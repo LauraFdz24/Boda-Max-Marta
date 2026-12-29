@@ -1,0 +1,6 @@
+{
+  "name": "Sofía & Mateo — Boda en Madrid",
+  "description": "Web de invitación one-page para la boda de verano de Sofía y Mateo en Madrid, con horarios, cómo llegar, dress code floral, galería y confirmación de asistencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
